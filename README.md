@@ -20,7 +20,7 @@ By default the tags will operate within the event context in which the field is 
 
 ## Schedule Creation
 
-This module does **_NOT_** cause schedules to be generated when first entering data into a field configured with one of the tags. Schedules must still be generated on the "Create Schedule" page (or via the [Auto-Schedule](https://github.com/lsgs/redcap-autoschedule) external module.
+This module does **_NOT_** cause schedules to be generated when first entering data into a field configured with one of the tags. Schedules must still be generated on the "Create Schedule" page (or via the [Auto-Schedule](https://github.com/lsgs/redcap-autoschedule) external module).
 
 ## Notes
 
@@ -28,3 +28,4 @@ Action tags are bi-directional:
 - Setting a value on the form updates data in the schedule/calendar.
 - Setting a value in the schedule/calendar updates form field value(s).
 - Multiple fields configured with the same tag _is_ supported. Updating the value in one tagged field will cause the value to also be updated in other tagged fields for the appropriate event.
+- Applying these action tags to fields in repeating instruments or in forms in repeating events is **_NOT_ supported**.

@@ -1,0 +1,31 @@
+{
+	"name": "Schedule Link Tags",
+	"description": "Action tags to link form fields with event properties in a record's schedule & calendar:<ul><li><code>@EVENT-DATE</code>: link a date field to the event date in the Schedule & Calendar<li><code>@EVENT-TIME</code>: link a datetime or time field to the event date/time or time in the Schedule & Calendar<li><code>@EVENT-STATUS</code>: link a radio/dropdown field (with values 0-5) to the event status in the Schedule & Calendar<li><code>@EVENT-NOTES</code>: link a notes field to the event notes in the Calendar</li></ul>",
+	"namespace": "MCRI\\ScheduleLinkTags",
+	"authors": [
+		{
+			"name": "Luke Stevens",
+			"email": "luke.stevens@mcri.edu.au",
+			"institution": "Murdoch Children's Research Institute"
+		}
+	],
+    "framework-version": 16,
+    "action-tags": [
+        {
+            "tag": "@EVENT-DATE",
+            "description": "Link a date field to the event date in the Schedule & Calendar."
+        },
+        {
+            "tag": "@EVENT-TIME",
+            "description": "Link a datetime or time field to the event date/time or time in the Schedule & Calendar."
+        },
+        {
+            "tag": "@EVENT-STATUS",
+            "description": "Link a radio/dropdown field (with values 0-5) to the event status in the Schedule & Calendar."
+        },
+        {
+            "tag": "@EVENT-NOTES",
+            "description": "Link a notes field to the event notes in the Calendar."
+        }
+    ]
+}
