@@ -10,7 +10,7 @@ use ExternalModules\AbstractExternalModule;
 class ScheduleLinkTags extends AbstractExternalModule
 {
     private int $project_id;
-    private string $record;
+    private ?string $record;
     private int $arm_id;
     private int $arm_num;
     private int $event_id;
@@ -552,7 +552,7 @@ class ScheduleLinkTags extends AbstractExternalModule
             
                     foreach (static::$AllTags as $tag) {
             
-                        if (strpos($evaluatedFieldAnnotation, $tag)) {
+                        if (strpos($evaluatedFieldAnnotation, $tag)!==false) {
                             $event_ref = \Form::getValueInActionTag($evaluatedFieldAnnotation, $tag);
                             $target_event_id = (empty($event_ref)) ? $this_event : \REDCap::getEventIdFromUniqueEvent($event_ref);
                             $is_valid = $this->validateFieldForTag($field, $tag);
